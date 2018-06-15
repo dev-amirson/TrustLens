@@ -1,0 +1,7 @@
+scikit-learn
+langchain-openai
+python-dotenv
+requests
+python-docx
+dotenv
+pypdf

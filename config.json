@@ -1,0 +1,21 @@
+{
+    "llm": {
+        "model_name": "gpt-5"
+    },
+    "credibility_evaluator": {
+        "thresholds": {
+            "true": 0.7,
+            "uncertain": 0.4
+        }
+    },
+    "evidence_analyzer": {
+        "source_weights": {
+            "gov": 1.0,
+            "edu": 0.9,
+            "research": 1.0,
+            "arxiv": 1.0,
+            "blog": 0.5,
+            "default": 0.3
+        }
+    }
+}
